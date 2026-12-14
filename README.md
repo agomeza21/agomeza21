@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm agomeza21 👋
 
-<!--
-**agomeza21/agomeza21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior DevSecOps Engineer | Systems Administration | Software Development
 
-Here are some ideas to get you started:
+I'm a Systems Technician with one year of professional experience in second-level IT support, server and network monitoring, and systems administration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently studying Software Engineering at 42 Urduliz, where I develop projects in Python and C while strengthening my knowledge of algorithms, data structures, concurrency and Unix systems.
+
+I'm interested in combining software development, systems administration and cybersecurity to build secure, automated and reliable infrastructures.
+
+### 🎯 Areas of Interest
+
+- DevSecOps and Infrastructure Automation
+- Linux Systems Administration
+- Cybersecurity and System Hardening
+- Software Development with Python and C
+- Cloud Computing and CI/CD
